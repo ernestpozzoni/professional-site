@@ -45,7 +45,7 @@ As a public speaker, I make complex ideas accessible.
 #### Medium-sized organisations and public-sector bodies
 
 * Digital Transformation & Governance
-* ICT Stategy
+* ICT Strategy
 * Market Intelligence & Business Development
 * Public & Keynote Speaking
 * Workshops & Facilitation

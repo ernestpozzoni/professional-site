@@ -31,7 +31,7 @@ As a public and keynote speaker, I also communicate complex ideas through clear,
 
 MSc Digital Transformation
 
-Tastmasters Area VP Public Relations & Club VP Education
+Toastmasters Area VP Public Relations & Club VP Education
 
 **Location:** St Albans (UK, England) and Verona (EU, Italy)\
 **Working languages:** English and Italian\
