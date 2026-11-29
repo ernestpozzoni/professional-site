@@ -7,7 +7,7 @@ layout: landing
 
 <h2 align="center"><img src=".gitbook/assets/2026_11_11-toasmtasters_circle.webp" alt="" data-size="original"></h2>
 
-## Market Intelligence & Technology Strategy Analyst Public & Keynote Speaker
+## Market Intelligence & Technology Strategy Analyst. Public & Keynote Speaker.
 
 ### I apply research, stakeholder engagement, data analysis and hand-on technology knowledge to market intelligence, business development and digital transformation.
 
