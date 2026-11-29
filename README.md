@@ -68,7 +68,7 @@ layout: landing
 
 {% columns %}
 {% column %}
-<p align="center"><a href="./">Home</a><br><a href="ernest-pozzoni-msc.md">Profile</a><br>Projects<br>Blogs<br><a href="https://260805huuhoa4wlxmku.nextcloud.hosting.zone/s/6LDNpk3ryS62md2">Download CV</a></p>
+<p align="center"><a href="./">Home</a><br><a href="ernest-pozzoni-msc.md">About me</a><br>Projects<br>Blogs<br><a href="https://260805huuhoa4wlxmku.nextcloud.hosting.zone/s/6LDNpk3ryS62md2">Download CV</a></p>
 {% endcolumn %}
 
 {% column %}
