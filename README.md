@@ -35,6 +35,7 @@ layout: landing
 
 * ### ICT & Technical Services
 * ### Market Intelligence & Business Development
+* ### Business Pitching & Presentation Skills Training
 {% endcolumn %}
 
 {% column width="33.33333333333333%" %}
@@ -44,16 +45,20 @@ layout: landing
 
 * ### Digital Transformation & Governance
 * ### Market Intelligence & Business Development
+* ### Public & Keynote Speaking
+* ### Workshops & Facilitation
+* ### Event Hosting & Moderation
+* ### Professional Presentation Skills Training
 {% endcolumn %}
 
 {% column width="33.33333333333333%" %}
 ### ![](.gitbook/assets/hp-speaking.webp)
 
-## Organisations, event organisers, individuals and groups
+## Event organisers, individuals and groups
 
 * ### Public & Keynote Speaking
-* ### Workshops & Facilitation
 * ### Event Hosting & Moderation
+* ### Workshops & Facilitation
 * ### Public Speaking Mentoring & Classes
 {% endcolumn %}
 {% endcolumns %}
