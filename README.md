@@ -9,9 +9,9 @@ layout: landing
 
 ## Market Intelligence & Technology Strategy Analyst. Public & Keynote Speaker.
 
-### I apply research, stakeholder engagement, data analysis and hand-on technology knowledge to market intelligence, business development and digital transformation.
+I apply research, stakeholder engagement, data analysis and hand-on technology knowledge to market intelligence, business development and digital transformation.
 
-### As a public speaker, I make complex ideas accessible.
+As a public speaker, I make complex ideas accessible.
 
 <p align="center"></p>
 
@@ -23,60 +23,64 @@ layout: landing
 
 ***
 
-## **How I can help your organisation**
+### **How I can help you**
 
 
 
 {% columns %}
-{% column width="25%" %}
-### ![](.gitbook/assets/hp-startup_micro_small.webp)
+{% column width="50%" %}
+<figure><img src=".gitbook/assets/image (4).png" alt=""><figcaption></figcaption></figure>
 
-## Start-ups, micro and small organisations&#x20;
+#### Start-ups, micro and small organisations&#x20;
 
-* ### IT Services
-* ### Digital Consultancy
-* ### Market Intelligence & Business Development
-* ### Business Pitching & Presentation Skills Training
+* IT Services
+* Digital Consultancy
+* Market Intelligence & Business Development
+* Business Pitching & Presentation Skills Training
 {% endcolumn %}
 
-{% column width="24.999999999999993%" %}
+{% column width="49.99999999999997%" %}
 <figure><img src=".gitbook/assets/image (2).png" alt="" width="563"><figcaption></figcaption></figure>
 
-## Medium-sized oirganisations and public-sector bodies
+#### Medium-sized oirganisations and public-sector bodies
 
-* ### Digital Transformation & Governance
-* ### ICT Stategy
-* ### Market Intelligence & Business Development
-* ### Public & Keynote Speaking
-* ### Workshops & Facilitation
-* ### Event Hosting & Moderation
-* ### Professional Presentation Skills Training
-{% endcolumn %}
-
-{% column width="25%" %}
-<figure><img src=".gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
-
-## Individuals and teams within large organisations
-
-* ### Technology Research & Digital Consultancy
-* ### Data Analysis & Visualisation
-* ### Public & Keynote Speaking
-* ### Event Hosting & Moderation
-* ### Workshops & Facilitation
-* ### Public Speaking Mentoring & Classes
-{% endcolumn %}
-
-{% column width="24.999999999999993%" %}
-### ![](.gitbook/assets/hp-speaking.webp)
-
-## Event organisers, individuals and groups
-
-* ### Public & Keynote Speaking
-* ### Event Hosting & Moderation
-* ### Workshops & Facilitation
-* ### Public Speaking Mentoring & Classes
+* Digital Transformation & Governance
+* ICT Stategy
+* Market Intelligence & Business Development
+* Public & Keynote Speaking
+* Workshops & Facilitation
+* Event Hosting & Moderation
+* Professional Presentation Skills Training
 {% endcolumn %}
 {% endcolumns %}
+
+{% columns %}
+{% column %}
+<figure><img src=".gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
+
+#### Individuals and teams within large organisations
+
+* Technology Research & Digital Consultancy
+* Data Analysis & Visualisation
+* Public & Keynote Speaking
+* Event Hosting & Moderation
+* Workshops & Facilitation
+* Public Speaking Mentoring & Classes
+{% endcolumn %}
+
+{% column %}
+<figure><img src=".gitbook/assets/image (3).png" alt=""><figcaption></figcaption></figure>
+
+#### Event organisers, individuals and groups
+
+* Public & Keynote Speaking
+* Event Hosting & Moderation
+* Workshops & Facilitation
+* Public Speaking Mentoring & Classes
+{% endcolumn %}
+{% endcolumns %}
+
+
 
 ***
 
