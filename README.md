@@ -33,7 +33,8 @@ layout: landing
 
 ## Start-ups, micro and small organisations&#x20;
 
-* ### ICT & Technical Services
+* ### IT Services
+* ### Digital Consultancy
 * ### Market Intelligence & Business Development
 * ### Business Pitching & Presentation Skills Training
 {% endcolumn %}
