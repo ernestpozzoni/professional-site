@@ -9,7 +9,7 @@ layout: landing
 
 ## Market Intelligence & Technology Strategy Analyst. Public & Keynote Speaker.
 
-I apply research, stakeholder engagement, data analysis and hand-on technology knowledge to market intelligence, business development and digital transformation.
+I apply research, stakeholder engagement, data analysis and hands-on technology knowledge to market intelligence, business development and digital transformation.
 
 As a public speaker, I make complex ideas accessible.
 
@@ -42,7 +42,7 @@ As a public speaker, I make complex ideas accessible.
 {% column width="49.99999999999997%" %}
 <figure><img src=".gitbook/assets/image (2).png" alt="" width="563"><figcaption></figcaption></figure>
 
-#### Medium-sized oirganisations and public-sector bodies
+#### Medium-sized organisations and public-sector bodies
 
 * Digital Transformation & Governance
 * ICT Stategy
