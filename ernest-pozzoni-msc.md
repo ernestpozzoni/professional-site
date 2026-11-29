@@ -46,7 +46,7 @@ Tastmasters Area VP Public Relations & Club VP Education
 * Energy and sustainable infrastructure.
 * Maritime and logistics.
 * Public sector, local government and public administration.
-* Banking and financial services.
+* Banking.
 * Professional conferences and training.
 {% endcolumn %}
 {% endcolumns %}
