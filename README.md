@@ -28,7 +28,7 @@ layout: landing
 
 
 {% columns %}
-{% column %}
+{% column width="25%" %}
 ### ![](.gitbook/assets/hp-startup_micro_small.webp)
 
 ## Start-ups, micro and small organisations&#x20;
@@ -39,12 +39,13 @@ layout: landing
 * ### Business Pitching & Presentation Skills Training
 {% endcolumn %}
 
-{% column width="33.33333333333333%" %}
-### <img src=".gitbook/assets/hp-mid_big_corp_public.webp" alt="" data-size="original">
+{% column width="24.999999999999993%" %}
+<figure><img src=".gitbook/assets/image (2).png" alt="" width="563"><figcaption></figcaption></figure>
 
-## Medium-sized and large organisations, including public-sector bodies
+## Medium-sized oirganisations and public-sector bodies
 
 * ### Digital Transformation & Governance
+* ### ICT Stategy
 * ### Market Intelligence & Business Development
 * ### Public & Keynote Speaking
 * ### Workshops & Facilitation
@@ -52,7 +53,20 @@ layout: landing
 * ### Professional Presentation Skills Training
 {% endcolumn %}
 
-{% column width="33.33333333333333%" %}
+{% column width="25%" %}
+<figure><img src=".gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
+
+## Individuals and teams within large organisations
+
+* ### Technology Research & Digital Consultancy
+* ### Data Analysis & Visualisation
+* ### Public & Keynote Speaking
+* ### Event Hosting & Moderation
+* ### Workshops & Facilitation
+* ### Public Speaking Mentoring & Classes
+{% endcolumn %}
+
+{% column width="24.999999999999993%" %}
 ### ![](.gitbook/assets/hp-speaking.webp)
 
 ## Event organisers, individuals and groups
