@@ -76,8 +76,8 @@ Toastmasters Area VP Public Relations & Club VP Education
 
 * **Spreadsheets:** Excel; LibreOffice Calc.
 * **Project management:** Jira; OpenProject.
-* **Business intelligence:** Power BI, Tableau; Apache Superset.
-* **Statistical analysis:** JASP.
+* **Business intelligence:** Power BI, Tableau; Apache Superset, RAWGraphs.
+* **Statistical analysis:** JASP, R.
 * **Database querying:** SQL.
 * **Customer relationship management:** Microsoft Dynamics 365 for CRM; SuiteCRM.
 * **Cloud:** Amazon Web Services (AWS), OpenStack (Horizon).
