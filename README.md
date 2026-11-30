@@ -13,25 +13,17 @@ I apply research, stakeholder engagement, data analysis and hands-on technology 
 
 As a public speaker, I make complex ideas accessible.
 
-<p align="center"></p>
-
 <p align="center"><a href="ernest-pozzoni-msc.md" class="button primary">About me</a></p>
-
-
-
-
 
 ***
 
 ### **How I can help you**
 
-
-
 {% columns %}
 {% column width="50%" %}
 <figure><img src=".gitbook/assets/image (4).png" alt=""><figcaption></figcaption></figure>
 
-#### Start-ups, micro and small organisations&#x20;
+#### Start-ups, micro and small organisations
 
 * IT Services
 * Digital Consultancy
@@ -40,7 +32,7 @@ As a public speaker, I make complex ideas accessible.
 {% endcolumn %}
 
 {% column width="49.99999999999997%" %}
-<figure><img src=".gitbook/assets/image (2).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/image (1).png" alt="" width="563"><figcaption></figcaption></figure>
 
 #### Medium-sized organisations and public-sector bodies
 
@@ -80,13 +72,11 @@ As a public speaker, I make complex ideas accessible.
 {% endcolumn %}
 {% endcolumns %}
 
-
-
 ***
 
 {% columns %}
 {% column %}
-<p align="center"><a href="./">Home</a><br><a href="ernest-pozzoni-msc.md">About me</a><br>Projects<br>Blogs<br><a href="https://260805huuhoa4wlxmku.nextcloud.hosting.zone/s/6LDNpk3ryS62md2">Download CV</a></p>
+<p align="center"><a href="./">Home</a><br><a href="ernest-pozzoni-msc.md">About me</a><br>Portfolio (coming soon)<br>Blog (coming soon)<br><a href="https://260805huuhoa4wlxmku.nextcloud.hosting.zone/s/6LDNpk3ryS62md2">Download CV</a></p>
 {% endcolumn %}
 
 {% column %}
