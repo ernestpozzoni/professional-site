@@ -56,35 +56,6 @@ Toastmasters Area VP Public Relations & Club VP Education
 * **Technology strategy and digital transformation:** Technology option assessments, software-rationalisation recommendations and transformation roadmaps covering systems, processes and operating models. Particular areas include open-source software, open standards, supplier dependency, digital sovereignty and digital resilience.
 * **Speaking and facilitation:** Keynotes, presentations, workshops and training on business, technology and digital transformation, making complex issues clear and supporting informed discussion.
 
-{% columns %}
-{% column width="58.333333333333336%" %}
-#### My skills
-
-* **Research and market intelligence:** Structured market and competitor research, customer segmentation, evidence gathering and evaluation, data analysis and visualisation, business case development and financial scenario modelling.
-* **New business development and partnerships:** Prospect and partner qualification, outreach, relationship building, partnership development, proposal writing and customer relationship management (CRM).
-* **Business and technology assessment:** Current-state and gap assessments, comparison of business and technology options, process analysis and operating model design.
-* **Stakeholder engagement:** Interviews, requirements gathering, understanding needs across teams and departments, and stakeholder follow-up.
-* **Governance and risk:** Risk identification, assessment of supplier and technology dependencies, and organisational readiness for change.
-* **Project coordination and leadership:** Planning, activity coordination, small-team leadership and action tracking.
-* **Public speaking and communication:** Public and keynote speaking, presentations, facilitation, speech evaluation, structured feedback, analytical writing and reporting.
-{% endcolumn %}
-
-{% column width="41.666666666666664%" %}
-#### Tools and platforms
-
-* **Spreadsheets:** Excel; LibreOffice Calc.
-* **Project management:** Jira; OpenProject.
-* **Business intelligence:** Power BI, Tableau; Apache Superset, RAWGraphs.
-* **Statistical analysis:** JASP, R.
-* **Database querying:** SQL.
-* **Customer relationship management:** Microsoft Dynamics 365 for CRM; SuiteCRM.
-* **Cloud:** Amazon Web Services (AWS), OpenStack (Horizon).
-* **Operating systems:** Linux/UNIX administration, networking and automation with Bash and Python; Windows at power-user level.
-* **Artificial Intelligence:** ChatGPT, Claude, local open source LLM deployment, AI-assisted research and analysis, workflow automation.
-* **ERP and finance:** ERPNet; Wave Financial.
-{% endcolumn %}
-{% endcolumns %}
-
 ### Professional Skills & Knowledge Matrix
 
 #### Speaking & Video Communication
