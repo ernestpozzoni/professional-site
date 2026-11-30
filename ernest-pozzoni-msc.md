@@ -82,30 +82,21 @@ Toastmasters Area VP Public Relations & Club VP Education
 * **Customer relationship management:** Microsoft Dynamics 365 for CRM; SuiteCRM.
 * **Cloud:** Amazon Web Services (AWS), OpenStack (Horizon).
 * **Operating systems:** Linux/UNIX administration, networking and automation with Bash and Python; Windows at power-user level.
-* **Artificial Intelligence:** ChatGPT, Claude, local LLM deployment, AI-assisted research and analysis, workflow automation.
+* **Artificial Intelligence:** ChatGPT, Claude, local open source LLM deployment, AI-assisted research and analysis, workflow automation.
 * **ERP and finance:** ERPNet; Wave Financial.
 {% endcolumn %}
 {% endcolumns %}
 
-### Education and training
+### Professional Skills & Knowledge Matrix
 
-{% columns %}
-{% column width="50%" %}
-#### Academic qualifications
 
-* **MSc Digital Transformation** - University of Hull, 2022–2024.
-* **BSc International Business Management** - ARU Cambridge, 2019–2021.
-{% endcolumn %}
 
-{% column width="50%" %}
-#### Professional training
+|                                                               |   |
+| ------------------------------------------------------------- | - |
+| <p>text text</p><ul><li>text text</li><li>text text</li></ul> |   |
+|                                                               |   |
 
-* Lean Six Sigma Yellow Belt.
-* Industrial Internet of Things (IIoT).
-* Linux systems, networking and cloud.
-* VSAT and radio frequency (RF).
-{% endcolumn %}
-{% endcolumns %}
+
 
 ***
 
