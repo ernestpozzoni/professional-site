@@ -91,7 +91,7 @@ Toastmasters Area VP Public Relations & Club VP Education
 
 #### Speaking & Video Communication
 
-| Categories | Specific Professional Knowledge |
+| Professional Capabilities | Specific Knowledge |
 | :--- | :--- |
 | <p>Live communication and event management</p><ul><li>Public and keynote speaking</li><li>Training, presentations, facilitation and panel moderation</li></ul> |  |
 | Speech evaluation and structured feedback | <p><strong>Applied frameworks and methodologies</strong></p><ul><li>Toastmasters structured speech evaluation methodology</li></ul> |
@@ -99,7 +99,7 @@ Toastmasters Area VP Public Relations & Club VP Education
 
 #### Market Intelligence & Business Development
 
-| Categories | Specific Professional Knowledge |
+| Professional Capabilities | Specific Knowledge |
 | :--- | :--- |
 | Market and competitive analysis, customer segmentation and open-source intelligence (OSINT) | <p><strong>Frameworks and methodologies</strong></p><ul><li>PESTEL analysis</li><li>Porter&#x27;s Five Forces</li></ul> |
 | Client acquisition and growth strategies, membership development | <p><strong>Frameworks and methodologies</strong></p><ul><li>Ansoff Matrix</li></ul> |
@@ -108,7 +108,7 @@ Toastmasters Area VP Public Relations & Club VP Education
 
 #### Business Analysis & Strategy
 
-| Categories | Specific Professional Knowledge |
+| Professional Capabilities | Specific Knowledge |
 | :--- | :--- |
 | Strategic assessment and planning, organisational goal setting, KPI management and performance benchmarking | <p><strong>Applied frameworks and methodologies</strong></p><ul><li>Toastmasters Distinguished Club Program (DCP)</li></ul><p><strong>Frameworks and methodologies</strong></p><ul><li>SWOT analysis</li><li>Toastmasters Club Success Plan</li><li>SMART objectives</li></ul> |
 | Business models, portfolios and resources | <p><strong>Frameworks and methodologies</strong></p><ul><li>Porter&#x27;s Value Chain</li><li>VRIO framework</li><li>BCG Matrix</li><li>Business Model Canvas</li></ul> |
@@ -119,7 +119,7 @@ Toastmasters Area VP Public Relations & Club VP Education
 
 #### Organisational Development
 
-| Categories | Specific Professional Knowledge |
+| Professional Capabilities | Specific Knowledge |
 | :--- | :--- |
 | Organisational design, culture, effectiveness and performance management | <p><strong>Applied frameworks and methodologies</strong></p><ul><li>Toastmasters organisational governance framework (Club Constitution and Standard Bylaws)</li></ul><p><strong>Frameworks and methodologies</strong></p><ul><li>McKinsey 7S Framework</li><li>Toastmasters Moments of Truth</li></ul><p><strong>Academic research</strong></p><ul><li>Open Source Project Structural Model (Stürmer and Myrach, 2006)</li></ul> |
 | Volunteer leadership, team and community development, coaching and mentoring | <p><strong>Frameworks and methodologies</strong></p><ul><li>Toastmasters Club Officer 360-Degree Evaluation</li><li>Toastmasters Club Mentoring Programme</li></ul><p><strong>Academic research</strong></p><ul><li>Open Source Community Building Model (Stürmer, 2005)</li><li>Community building</li><li>Levels of community building</li><li>Leadership skills and behavioural assessment (Stürmer, 2005)</li><li>Community and ecosystem health assessment (Shaikh and Levina, 2019)</li></ul> |
@@ -129,7 +129,7 @@ Toastmasters Area VP Public Relations & Club VP Education
 
 #### Technology Strategy
 
-| Categories | Specific Professional Knowledge |
+| Professional Capabilities | Specific Knowledge |
 | :--- | :--- |
 | Technology and software assessment | <p><strong>Applied frameworks and methodologies</strong></p><ul><li>Navica Open Source Maturity Model</li></ul><p><strong>Academic research</strong></p><ul><li>Open Source Software Quality Evaluation Framework (Spinellis et al., 2009)</li><li>Open-source software quality metrics (Spinellis et al., 2009)</li></ul> |
 | Open-source ecosystems and development practices | <p><strong>Academic research</strong></p><ul><li>Open-source project prerequisites assessment (Stürmer, 2005)</li><li>Open innovation communities (Shaikh and Levina, 2019)</li><li>Peer-reviewed software development</li></ul> |
@@ -138,27 +138,27 @@ Toastmasters Area VP Public Relations & Club VP Education
 
 #### Data Analysis
 
-| Categories | Specific Professional Knowledge |
+| Professional Capabilities | Specific Knowledge |
 | :--- | :--- |
 | Quantitative and qualitative analysis, data visualisation and exploration, data querying | <p><strong>Spreadsheet software</strong></p><ul><li>LibreOffice Calc</li><li>Excel</li></ul><p><strong>Statistical analysis software</strong></p><ul><li>JASP</li></ul><p><strong>Business intelligence platforms</strong></p><ul><li>Power BI</li><li>Tableau</li><li>Apache Superset</li></ul><p><strong>Data visualisation software</strong></p><ul><li>RAWGraphs</li></ul><p><strong>Query languages</strong></p><ul><li>SQL</li></ul> |
 
 #### Artificial Intelligence
 
-| Categories | Specific Professional Knowledge |
+| Professional Capabilities | Specific Knowledge |
 | :--- | :--- |
 | Local open-source LLM deployment |  |
 | AI-assisted research and analysis, workflow automation | <p><strong>AI applications</strong></p><ul><li>ChatGPT</li><li>Claude</li></ul> |
 
 #### Project & CRM Systems
 
-| Categories | Specific Professional Knowledge |
+| Professional Capabilities | Specific Knowledge |
 | :--- | :--- |
 | Project, speaking-club and event management systems | <p><strong>Project management software</strong></p><ul><li>OpenProject</li><li>Jira</li></ul><p><strong>Speaking-club management software</strong></p><ul><li>easySPEAK</li></ul> |
 | CRM systems | <p><strong>Customer relationship management software</strong></p><ul><li>SuiteCRM</li><li>Microsoft Dynamics 365</li></ul> |
 
 #### Information Technology
 
-| Categories | Specific Professional Knowledge |
+| Professional Capabilities | Specific Knowledge |
 | :--- | :--- |
 | Operating systems, system administration, scripting and workflow development | <p><strong>Operating systems</strong></p><ul><li>Linux (system administration)</li><li>Windows</li></ul><p><strong>Shells and scripting languages</strong></p><ul><li>Bash</li></ul><p><strong>Programming languages</strong></p><ul><li>Python (workflows)</li></ul> |
 | Office productivity, file management and collaboration | <p><strong>Office productivity software</strong></p><ul><li>LibreOffice</li><li>Apache OpenOffice</li></ul><p><strong>Office productivity and collaboration platforms</strong></p><ul><li>Collabora Online</li><li>Microsoft 365</li><li>Google Workspace</li></ul><p><strong>File management and collaboration platforms</strong></p><ul><li>Nextcloud</li></ul> |
