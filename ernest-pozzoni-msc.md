@@ -82,7 +82,7 @@ Toastmasters Area VP Public Relations & Club VP Education
 * **Customer relationship management:** Microsoft Dynamics 365 for CRM; SuiteCRM.
 * **Cloud:** Amazon Web Services (AWS), OpenStack (Horizon).
 * **Operating systems:** Linux/UNIX administration, networking and automation with Bash and Python; Windows at power-user level.
-* **AI platforms:** Copilot Studio, Gemini Enterprise Agent Platform; Ollama.
+* **Artificial Intelligence:** ChatGPT, Claude, local LLM deployment, AI-assisted research and analysis, workflow automation.
 * **ERP and finance:** ERPNet; Wave Financial.
 {% endcolumn %}
 {% endcolumns %}
