@@ -32,7 +32,7 @@ As a public speaker, I make complex ideas accessible.
 * Assess and configure solutions to improve digital privacy and control over business data.
 * Identify new customers, markets and growth opportunities.
 * Provide practical training to help you and your staff understand and use technology.
-* Help you develop business pitching and presentation skills..
+* Help you develop business pitching and presentation skills.
 {% endcolumn %}
 
 {% column width="49.99999999999997%" %}
