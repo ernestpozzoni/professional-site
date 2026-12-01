@@ -1,8 +1,8 @@
 ---
-tagTitle: About me | Ernest Pozzoni, MSc
+tagTitle: Ernest Pozzoni, MSc | Who I Am
 ---
 
-# Ernest Pozzoni, MSc
+# Who I Am
 
 {% columns %}
 {% column width="41.66666666666667%" %}
@@ -65,12 +65,12 @@ Toastmasters Area VP Public Relations & Club VP Education
 
 {% columns %}
 {% column %}
-<p align="center"><a href="./">Home</a><br><a href="ernest-pozzoni-msc.md">About me</a><br>Portfolio (coming soon)<br>Blog (coming soon)<br>References (coming soon)<br><a href="https://260805huuhoa4wlxmku.nextcloud.hosting.zone/s/6LDNpk3ryS62md2">Download Professional Profile Pack</a></p>
+<p align="center"><a href="./">Home</a><br><a href="ernest-pozzoni-msc.md">Who I am</a><br>Portfolio (coming soon)<br>Blog (coming soon)<br>References (coming soon)<br><a href="https://260805huuhoa4wlxmku.nextcloud.hosting.zone/s/6LDNpk3ryS62md2">Download Professional Profile Pack</a></p>
 {% endcolumn %}
 
 {% column %}
-<p align="center"><a href="https://cal.com/ernest.pozzoni/flexible-meeting" class="button secondary">Book a call</a></p>
+<p align="center"><a href="https://cal.com/ernest.pozzoni/flexible-meeting" class="button primary">Book a call</a></p>
 
-<p align="center"><a href="mailto:hello+gitbook@ernestpozzoni.com" class="button secondary">Email me</a></p>
+<p align="center"><a href="mailto:hello+gitbook@ernestpozzoni.com" class="button primary">Email me</a></p>
 {% endcolumn %}
 {% endcolumns %}
