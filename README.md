@@ -25,10 +25,14 @@ As a public speaker, I make complex ideas accessible.
 
 #### Start-ups, micro and small organisations
 
-* IT Services
-* Digital Consultancy
-* Market Intelligence & Business Development
-* Business Pitching & Presentation Skills Training
+* Select and configure software to improve business operations.
+* Identify ways to reduce software costs and reliance on suppliers.
+* Configure AI tools and automate workflows to increase productivity.
+* Analyse and visualise data to support business decisions.
+* Assess and configure solutions to improve digital privacy and control over business data.
+* Identify new customers, markets and growth opportunities.
+* Provide practical training to help you and your staff understand and use technology.
+* Help you develop business pitching and presentation skills.
 {% endcolumn %}
 
 {% column width="49.99999999999997%" %}
@@ -36,13 +40,15 @@ As a public speaker, I make complex ideas accessible.
 
 #### Medium-sized organisations and public-sector bodies
 
-* Digital Transformation & Governance
-* ICT Strategy
-* Market Intelligence & Business Development
-* Public & Keynote Speaking
-* Workshops & Facilitation
-* Event Hosting & Moderation
-* Professional Presentation Skills Training
+* Assess organisational processes, systems and working practices to identify improvements.
+* Develop strategies to improve technology management, governance and investment decisions.
+* Identify market opportunities through research and competitive analysis.
+* Analyse and visualise data to support business decisions.
+* Provide practical training to help you and your staff understand and use technology.
+* Inform and engage your audiences through talks and keynote speeches.
+* Facilitate workshops to develop knowledge, ideas and solutions.
+* Host events and moderate discussions.
+* Help you design and deliver effective professional presentations.
 {% endcolumn %}
 {% endcolumns %}
 
@@ -52,12 +58,15 @@ As a public speaker, I make complex ideas accessible.
 
 #### Individuals and teams within large organisations
 
-* Technology Research & Digital Consultancy
-* Data Analysis & Visualisation
-* Public & Keynote Speaking
-* Event Hosting & Moderation
-* Workshops & Facilitation
-* Public Speaking Mentoring & Classes
+* Research and assess technology solutions to support your decisions.
+* Analyse and visualise data to support business decisions.
+* Help you understand technology through personalised training.
+* Help you prepare for technology-related roles and promotions through targeted training and presentation preparation.
+* Inform and engage your audiences through talks and keynote speeches.
+* Facilitate workshops to develop knowledge, ideas and solutions.
+* Host events and moderate discussions.
+* Help you design and deliver effective professional presentations.
+* Help you develop public speaking skills through training and mentoring.
 {% endcolumn %}
 
 {% column %}
@@ -65,10 +74,13 @@ As a public speaker, I make complex ideas accessible.
 
 #### Event organisers, individuals and groups
 
-* Public & Keynote Speaking
-* Event Hosting & Moderation
-* Workshops & Facilitation
-* Public Speaking Mentoring & Classes
+* Inform and engage your audiences through talks and keynote speeches.
+* Facilitate workshops to develop knowledge, ideas and solutions.
+* Host events and moderate discussions.
+* Help you understand technology through personalised training.
+* Help you prepare for technology-related roles and promotions through targeted training and presentation preparation.
+* Help you design and deliver effective professional presentations.
+* Help you develop public speaking skills through training and mentoring.
 {% endcolumn %}
 {% endcolumns %}
 
