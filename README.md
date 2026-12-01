@@ -17,7 +17,7 @@ As a public speaker, I make complex ideas accessible.
 
 ***
 
-### **How I can help you**
+<h2 align="center"><strong>How I can help you</strong></h2>
 
 {% columns %}
 {% column width="50%" %}
