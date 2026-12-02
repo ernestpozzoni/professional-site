@@ -57,6 +57,12 @@ Toastmasters Area VP Public Relations & Club VP Education
 
 ### Professional Skills & Knowledge
 
+
+
+<figure><img src=".gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
+
+
+
 * **Speaking & Video Communication:** Public and keynote speaking; training, presentations, facilitation, panel moderation and event management; speech evaluation and structured feedback; on-camera presenting, scriptwriting and video content production for social media.
 * **Market Intelligence & Business Development:** Market and competitive analysis; customer segmentation and open-source intelligence (OSINT); client acquisition and growth strategies; membership development; commercial due diligence; strategic partnerships, alliance assessment and inter-organisational relationships.
 * **Business Analysis & Strategy:** Strategic assessment and planning; organisational goal setting, KPI management and performance benchmarking; business models, portfolios and resources; project management, governance, financial and operational planning; stakeholder engagement, survey research and questionnaire design; requirements, gap and risk assessment; business cases, financial scenarios, analytical writing, executive reporting and systems thinking.
